@@ -1,0 +1,545 @@
+{
+  "count": 108,
+  "rows": [
+    {
+      "path": "/api/alerts",
+      "methods": "GET,POST",
+      "file": "app/api/alerts/route.ts"
+    },
+    {
+      "path": "/api/anomalies",
+      "methods": "GET",
+      "file": "app/api/anomalies/route.ts"
+    },
+    {
+      "path": "/api/auth/activity",
+      "methods": "GET,POST",
+      "file": "app/api/auth/activity/route.ts"
+    },
+    {
+      "path": "/api/auth/forgot-password",
+      "methods": "POST",
+      "file": "app/api/auth/forgot-password/route.ts"
+    },
+    {
+      "path": "/api/auth/forgot-password/verify",
+      "methods": "POST",
+      "file": "app/api/auth/forgot-password/verify/route.ts"
+    },
+    {
+      "path": "/api/auth/google/callback",
+      "methods": "GET",
+      "file": "app/api/auth/google/callback/route.ts"
+    },
+    {
+      "path": "/api/auth/google",
+      "methods": "GET",
+      "file": "app/api/auth/google/route.ts"
+    },
+    {
+      "path": "/api/auth/login",
+      "methods": "POST",
+      "file": "app/api/auth/login/route.ts"
+    },
+    {
+      "path": "/api/auth/logout",
+      "methods": "POST",
+      "file": "app/api/auth/logout/route.ts"
+    },
+    {
+      "path": "/api/auth/mfa/verify",
+      "methods": "POST",
+      "file": "app/api/auth/mfa/verify/route.ts"
+    },
+    {
+      "path": "/api/auth/register/complete",
+      "methods": "POST",
+      "file": "app/api/auth/register/complete/route.ts"
+    },
+    {
+      "path": "/api/auth/register/start",
+      "methods": "POST",
+      "file": "app/api/auth/register/start/route.ts"
+    },
+    {
+      "path": "/api/auth/register/verify",
+      "methods": "POST",
+      "file": "app/api/auth/register/verify/route.ts"
+    },
+    {
+      "path": "/api/auth/reset-password",
+      "methods": "GET,POST",
+      "file": "app/api/auth/reset-password/route.ts"
+    },
+    {
+      "path": "/api/auth/revoke-login",
+      "methods": "POST",
+      "file": "app/api/auth/revoke-login/route.ts"
+    },
+    {
+      "path": "/api/availability",
+      "methods": "GET",
+      "file": "app/api/availability/route.ts"
+    },
+    {
+      "path": "/api/billing/checkout-stub",
+      "methods": "POST",
+      "file": "app/api/billing/checkout-stub/route.ts"
+    },
+    {
+      "path": "/api/billing/checkout/confirm",
+      "methods": "POST",
+      "file": "app/api/billing/checkout/confirm/route.ts"
+    },
+    {
+      "path": "/api/billing/checkout",
+      "methods": "POST",
+      "file": "app/api/billing/checkout/route.ts"
+    },
+    {
+      "path": "/api/billing/subscription",
+      "methods": "GET",
+      "file": "app/api/billing/subscription/route.ts"
+    },
+    {
+      "path": "/api/billing/webhook",
+      "methods": "POST",
+      "file": "app/api/billing/webhook/route.ts"
+    },
+    {
+      "path": "/api/capacity",
+      "methods": "GET",
+      "file": "app/api/capacity/route.ts"
+    },
+    {
+      "path": "/api/clients/[id]/provision",
+      "methods": "POST",
+      "file": "app/api/clients/[id]/provision/route.ts"
+    },
+    {
+      "path": "/api/clients/[id]",
+      "methods": "GET,PATCH,DELETE",
+      "file": "app/api/clients/[id]/route.ts"
+    },
+    {
+      "path": "/api/clients/check",
+      "methods": "GET",
+      "file": "app/api/clients/check/route.ts"
+    },
+    {
+      "path": "/api/clients",
+      "methods": "GET,POST",
+      "file": "app/api/clients/route.ts"
+    },
+    {
+      "path": "/api/device-access-history",
+      "methods": "GET",
+      "file": "app/api/device-access-history/route.ts"
+    },
+    {
+      "path": "/api/endpoint-devices/resolve",
+      "methods": "GET",
+      "file": "app/api/endpoint-devices/resolve/route.ts"
+    },
+    {
+      "path": "/api/error-reports",
+      "methods": "POST",
+      "file": "app/api/error-reports/route.ts"
+    },
+    {
+      "path": "/api/flows/collector",
+      "methods": "GET,POST",
+      "file": "app/api/flows/collector/route.ts"
+    },
+    {
+      "path": "/api/flows/ingest",
+      "methods": "POST",
+      "file": "app/api/flows/ingest/route.ts"
+    },
+    {
+      "path": "/api/flows",
+      "methods": "GET,POST",
+      "file": "app/api/flows/route.ts"
+    },
+    {
+      "path": "/api/fortigate/[[...path]]",
+      "methods": "GET,POST,PUT,PATCH,DELETE",
+      "file": "app/api/fortigate/[[...path]]/route.ts"
+    },
+    {
+      "path": "/api/incidents/[id]",
+      "methods": "GET,POST,PATCH,DELETE",
+      "file": "app/api/incidents/[id]/route.ts"
+    },
+    {
+      "path": "/api/incidents/assignees",
+      "methods": "GET",
+      "file": "app/api/incidents/assignees/route.ts"
+    },
+    {
+      "path": "/api/incidents",
+      "methods": "GET,POST",
+      "file": "app/api/incidents/route.ts"
+    },
+    {
+      "path": "/api/invites/[id]/resend",
+      "methods": "POST",
+      "file": "app/api/invites/[id]/resend/route.ts"
+    },
+    {
+      "path": "/api/invites/[id]/revoke",
+      "methods": "POST",
+      "file": "app/api/invites/[id]/revoke/route.ts"
+    },
+    {
+      "path": "/api/invites/accept",
+      "methods": "GET,POST",
+      "file": "app/api/invites/accept/route.ts"
+    },
+    {
+      "path": "/api/invites",
+      "methods": "GET,POST",
+      "file": "app/api/invites/route.ts"
+    },
+    {
+      "path": "/api/location",
+      "methods": "GET,POST",
+      "file": "app/api/location/route.ts"
+    },
+    {
+      "path": "/api/me/client",
+      "methods": "GET,POST",
+      "file": "app/api/me/client/route.ts"
+    },
+    {
+      "path": "/api/me/mfa/confirm",
+      "methods": "POST",
+      "file": "app/api/me/mfa/confirm/route.ts"
+    },
+    {
+      "path": "/api/me/mfa/disable",
+      "methods": "POST",
+      "file": "app/api/me/mfa/disable/route.ts"
+    },
+    {
+      "path": "/api/me/mfa/enroll",
+      "methods": "POST",
+      "file": "app/api/me/mfa/enroll/route.ts"
+    },
+    {
+      "path": "/api/me/mfa/otp/send",
+      "methods": "POST",
+      "file": "app/api/me/mfa/otp/send/route.ts"
+    },
+    {
+      "path": "/api/me/mfa/otp/verify",
+      "methods": "POST",
+      "file": "app/api/me/mfa/otp/verify/route.ts"
+    },
+    {
+      "path": "/api/me/password",
+      "methods": "POST",
+      "file": "app/api/me/password/route.ts"
+    },
+    {
+      "path": "/api/me",
+      "methods": "GET,PATCH",
+      "file": "app/api/me/route.ts"
+    },
+    {
+      "path": "/api/me/welcome/complete",
+      "methods": "POST",
+      "file": "app/api/me/welcome/complete/route.ts"
+    },
+    {
+      "path": "/api/metrics",
+      "methods": "GET",
+      "file": "app/api/metrics/route.ts"
+    },
+    {
+      "path": "/api/nms",
+      "methods": "GET,POST",
+      "file": "app/api/nms/route.ts"
+    },
+    {
+      "path": "/api/notifications",
+      "methods": "GET,POST",
+      "file": "app/api/notifications/route.ts"
+    },
+    {
+      "path": "/api/omada-clients",
+      "methods": "GET",
+      "file": "app/api/omada-clients/route.ts"
+    },
+    {
+      "path": "/api/omada-health",
+      "methods": "GET",
+      "file": "app/api/omada-health/route.ts"
+    },
+    {
+      "path": "/api/omada-lifecycle",
+      "methods": "GET",
+      "file": "app/api/omada-lifecycle/route.ts"
+    },
+    {
+      "path": "/api/omada-traffic",
+      "methods": "GET",
+      "file": "app/api/omada-traffic/route.ts"
+    },
+    {
+      "path": "/api/overview",
+      "methods": "GET",
+      "file": "app/api/overview/route.ts"
+    },
+    {
+      "path": "/api/permissions",
+      "methods": "GET,PATCH",
+      "file": "app/api/permissions/route.ts"
+    },
+    {
+      "path": "/api/platform/audit",
+      "methods": "GET",
+      "file": "app/api/platform/audit/route.ts"
+    },
+    {
+      "path": "/api/platform/backups",
+      "methods": "GET,POST",
+      "file": "app/api/platform/backups/route.ts"
+    },
+    {
+      "path": "/api/platform/error-reports",
+      "methods": "GET,PATCH",
+      "file": "app/api/platform/error-reports/route.ts"
+    },
+    {
+      "path": "/api/platform/health",
+      "methods": "GET",
+      "file": "app/api/platform/health/route.ts"
+    },
+    {
+      "path": "/api/platform/intrusion",
+      "methods": "GET,PATCH",
+      "file": "app/api/platform/intrusion/route.ts"
+    },
+    {
+      "path": "/api/platform/settings",
+      "methods": "GET,POST,DELETE",
+      "file": "app/api/platform/settings/route.ts"
+    },
+    {
+      "path": "/api/providers/[kind]",
+      "methods": "GET",
+      "file": "app/api/providers/[kind]/route.ts"
+    },
+    {
+      "path": "/api/providers",
+      "methods": "GET",
+      "file": "app/api/providers/route.ts"
+    },
+    {
+      "path": "/api/reports",
+      "methods": "GET,POST,PATCH,DELETE",
+      "file": "app/api/reports/route.ts"
+    },
+    {
+      "path": "/api/roles/[id]",
+      "methods": "PATCH,DELETE",
+      "file": "app/api/roles/[id]/route.ts"
+    },
+    {
+      "path": "/api/roles",
+      "methods": "GET,POST",
+      "file": "app/api/roles/route.ts"
+    },
+    {
+      "path": "/api/security-events",
+      "methods": "GET",
+      "file": "app/api/security-events/route.ts"
+    },
+    {
+      "path": "/api/site-options",
+      "methods": "GET",
+      "file": "app/api/site-options/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/adapter-status",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/adapter-status/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge-endpoint-log",
+      "methods": "GET,DELETE",
+      "file": "app/api/sites/[id]/edge-endpoint-log/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/address-objects",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/address-objects/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/alarms",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/alarms/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/arp",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/arp/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/backup",
+      "methods": "POST",
+      "file": "app/api/sites/[id]/edge/backup/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/devices",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/devices/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/dhcp-leases/clear",
+      "methods": "POST",
+      "file": "app/api/sites/[id]/edge/dhcp-leases/clear/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/dhcp-leases",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/dhcp-leases/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/dhcp-servers",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/dhcp-servers/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/dns-map-prefixes",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/dns-map-prefixes/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/dns-mappings",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/dns-mappings/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/flow-export",
+      "methods": "POST",
+      "file": "app/api/sites/[id]/edge/flow-export/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/health",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/health/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/interface-traffic",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/interface-traffic/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/interface",
+      "methods": "POST",
+      "file": "app/api/sites/[id]/edge/interface/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/policies",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/policies/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/routes",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/routes/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/session-trend",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/session-trend/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/sessions",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/sessions/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/traffic-apps",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/traffic-apps/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/traffic-ips",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/traffic-ips/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/edge/vpn-stats",
+      "methods": "GET",
+      "file": "app/api/sites/[id]/edge/vpn-stats/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/providers",
+      "methods": "GET,POST,DELETE",
+      "file": "app/api/sites/[id]/providers/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]",
+      "methods": "GET,PATCH,DELETE",
+      "file": "app/api/sites/[id]/route.ts"
+    },
+    {
+      "path": "/api/sites/[id]/sangfor-endpoint-log",
+      "methods": "(see file)",
+      "file": "app/api/sites/[id]/sangfor-endpoint-log/route.ts"
+    },
+    {
+      "path": "/api/sites",
+      "methods": "GET,POST",
+      "file": "app/api/sites/route.ts"
+    },
+    {
+      "path": "/api/sites/test",
+      "methods": "POST",
+      "file": "app/api/sites/test/route.ts"
+    },
+    {
+      "path": "/api/threat-response",
+      "methods": "GET,POST",
+      "file": "app/api/threat-response/route.ts"
+    },
+    {
+      "path": "/api/topology",
+      "methods": "GET,POST",
+      "file": "app/api/topology/route.ts"
+    },
+    {
+      "path": "/api/users/[id]/mfa/disable",
+      "methods": "POST",
+      "file": "app/api/users/[id]/mfa/disable/route.ts"
+    },
+    {
+      "path": "/api/users/[id]",
+      "methods": "GET,PATCH,DELETE",
+      "file": "app/api/users/[id]/route.ts"
+    },
+    {
+      "path": "/api/users/[id]/sessions",
+      "methods": "GET,DELETE",
+      "file": "app/api/users/[id]/sessions/route.ts"
+    },
+    {
+      "path": "/api/users/[id]/set-password-link",
+      "methods": "POST",
+      "file": "app/api/users/[id]/set-password-link/route.ts"
+    },
+    {
+      "path": "/api/users",
+      "methods": "GET,POST",
+      "file": "app/api/users/route.ts"
+    }
+  ]
+}

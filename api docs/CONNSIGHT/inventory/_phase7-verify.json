@@ -1,0 +1,41 @@
+{
+  "nmsRoutes": {
+    "live": 108,
+    "locked": 108,
+    "onlyLive": [],
+    "onlyLock": []
+  },
+  "fortigate": {
+    "apiKeys": 90,
+    "unique": 88,
+    "missingInv": [],
+    "missingRef": []
+  },
+  "omada": {
+    "clientHasTokenPath": true,
+    "invHasProbeOnly": true,
+    "refHasProbeOnly": true,
+    "prodPatternsChecked": 14
+  },
+  "edge": {
+    "catalogIds": 16,
+    "missingInMatrix": []
+  },
+  "scrub": {
+    "secretHits": [],
+    "staleHits": [
+      {
+        "file": "documentation\\api\\conventions.md",
+        "path": "monitor/ips/stats"
+      },
+      {
+        "file": "documentation\\api\\fortigate-api-reference.md",
+        "path": "monitor/ips/stats"
+      }
+    ]
+  },
+  "nmsCatalogCoverage": {
+    "catalogPathMentions": 111,
+    "missingInCatalog": []
+  }
+}
