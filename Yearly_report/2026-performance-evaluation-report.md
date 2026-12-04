@@ -93,7 +93,7 @@ xychart-beta
 
 ---
 
-# 2. CONNSIGHT Project Timeline
+# 2. CONNSIGHT 
 
 ### Research Breakdown
 
@@ -146,10 +146,7 @@ pie showData
 
 | Strengths | Challenges | Actions Taken |
 |---|---|---|
-| Willingness to Learn | Limited Networking Knowledge | Self-Study and Research |
-| Technical Adaptability | Lack of Technical Training | Online Tutorials and Learning |
-| Strong Problem-Solving Skills | Unfamiliar Network Infrastructure | Studying Vendor Documentation |
-| Commitment to Delivery | Limited Development Time | Continuous Testing and Improvement |
+| Eager to Learn | Networking Knowledge and Training Gap | Self-Study, Online Tutorials, and Vendor Documentation |
 
 ### CONNSIGHT — Project Status
 
@@ -164,8 +161,8 @@ pie showData
 # 3. SWOT Analysis  NMP & CONNSIGHT
 
 ### Strengths
-- Adaptable, willing to learn, strong problem-solving
-- Roles fulfilled on both projects
+- Adaptable, willing to learn, strong problem solving
+- Maintained full accountability for all project roles and deliverables.
 - CONNSIGHT delivered on timeline
 
 ### Weaknesses
@@ -173,7 +170,7 @@ pie showData
 - Frequent change of plan and revision recovery (NMP)
 
 ### Opportunities
-- Vendor docs / APIs and self-directed learning
+- Vendor docs / APIs and self learning
 - Continuous improvement and schedule replanning
 
 ### Threats
